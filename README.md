@@ -17,8 +17,6 @@ I enjoy building **production-ready systems**, improving performance, and solvin
 
 <table>
 <tr>
-<td width="100%">
-
 ### **Backend & Languages**
 - Python, FastAPI, Flask  
 - REST APIs, Async Programming  
@@ -31,8 +29,6 @@ I enjoy building **production-ready systems**, improving performance, and solvin
 - Docker, CI/CD  
 - AWS (EC2, S3)  
 - Git/GitHub, Nginx, Postman  
-
-</td>
 </tr>
 </table>
 
